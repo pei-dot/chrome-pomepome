@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "ポメポメ on the Web",
+  "version": "1.0.0",
+  "description": "ポメラニアンが画面を自由気ままに駆け回ります",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["pome_stand.png", "pome_walk1.png", "pome_walk2.png", "pome_surprised.png", "pome_jump.png", "pome_peek.png", "pome_sleep.png", "bark.mp3", "food.png"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
